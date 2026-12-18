@@ -34,6 +34,6 @@ An Enterprise Retrieval-Augmented Generation (RAG) application that enables user
 
 Currently under development.
 
-##;3 Author
+##; Author
 
 Roshan Shelar
