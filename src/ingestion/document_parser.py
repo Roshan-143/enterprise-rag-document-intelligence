@@ -108,4 +108,18 @@ def parse_pdf(pdf_path):
         print(f"Error processing {pdf_path.name}: {error}")
 
 
+def process_all_pdfs():
+
+    pdf_files = list(INPUT_DIR.rglob("*.pdf"))
+
+    if not pdf_files:
+        print("No PDF files found!")
+        return
+
+    print(f"Found {len(pdf_files)} PDF files.")
+
+    for pdf_file in pdf_files:
+        parse_pdf(pdf_file)
+
+
 
