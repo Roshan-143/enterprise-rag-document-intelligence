@@ -122,4 +122,16 @@ def process_all_pdfs():
         parse_pdf(pdf_file)
 
 
+if __name__ == "__main__":
 
+    # Test only the healthcare PDF initially
+    medical_pdf = (
+        INPUT_DIR /
+        "healthcare" /
+        "cdsco_medical_device_alert.pdf"
+    )
+
+    if medical_pdf.exists():
+        parse_pdf(medical_pdf)
+    else:
+        print(f"PDF not found: {medical_pdf}")
